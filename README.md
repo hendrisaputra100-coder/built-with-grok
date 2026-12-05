@@ -12,7 +12,7 @@ I use Grok Bot agents to deploy, update, and operate this work in production —
 
 Company website for Jarvis Developer: websites and digital systems that help local businesses introduce themselves online, tidy daily records, and run operations.
 
-**Stack:** Cloudflare Workers with static assets, KV, WaroengPay QRIS.
+**Stack:** Cloudflare Workers with static assets, KV, QRIS payments.
 
 **With Grok Bot:** The site is deployed and maintained with Grok Bot agents on Cloudflare Workers. New pages and demos are shipped the same way.
 
@@ -23,9 +23,9 @@ Company website for Jarvis Developer: websites and digital systems that help loc
 
 **Live:** [www.jarvisdeveloper.web.id/bayar/?paket=compro-basic](https://www.jarvisdeveloper.web.id/bayar/?paket=compro-basic)
 
-Checkout for Jarvis website packages and monthly service. Customers pay with WaroengPay QRIS through e-wallets or m-banking (DANA, OVO, GoPay, ShopeePay, BCA, and others). Payment status is confirmed automatically.
+Checkout for Jarvis website packages and monthly service. Customers pay by scanning a QRIS code with an e-wallet or m-banking app, then confirm by sending proof of payment.
 
-**Stack:** Cloudflare Workers, KV, WaroengPay QRIS.
+**Stack:** Cloudflare Workers, KV, QRIS payments.
 
 **With Grok Bot:** Built on the Jarvis site and taken live with Grok Bot agents after a test period.
 
@@ -122,7 +122,7 @@ Example beauty salon site, with services and WhatsApp booking.
 
 ## Stack used across this work
 
-Cloudflare Workers and Pages, D1 / KV, React, FastAPI, MongoDB, WaroengPay QRIS.
+Cloudflare Workers and Pages, D1 / KV, React, FastAPI, MongoDB, QRIS payments.
 
 ## Contact
 
