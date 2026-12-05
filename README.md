@@ -23,7 +23,7 @@ Company website for Jarvis Developer: websites and digital systems that help loc
 
 **Live:** [www.jarvisdeveloper.web.id/bayar/?paket=compro-basic](https://www.jarvisdeveloper.web.id/bayar/?paket=compro-basic)
 
-Checkout for Jarvis website packages and monthly service. Customers pay by scanning a QRIS code with an e-wallet or m-banking app, then confirm by sending proof of payment.
+Checkout for Jarvis website packages and monthly service. Customers scan a QRIS code that already carries the package amount (generated per package from a static QRIS, with the EMV CRC recomputed), pay with an e-wallet or m-banking app, then send proof of payment over WhatsApp. Payments are checked manually. The QR is hidden in the screenshots.
 
 **Stack:** Cloudflare Workers, KV, QRIS payments.
 
