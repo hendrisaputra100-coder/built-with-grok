@@ -120,6 +120,12 @@ Example beauty salon site, with services and WhatsApp booking.
 ![Salon desktop](screenshots/salon-desktop.jpg)
 ![Salon mobile](screenshots/salon-mobile.jpg)
 
+## Open source
+
+**Repo:** [qris-dinamis](https://github.com/hendrisaputra100-coder/qris-dinamis)
+
+A small MIT-licensed JavaScript library that takes a static QRIS (EMVCo) payload, embeds an exact rupiah amount, and recomputes the CRC so e-wallet and m-banking apps will accept the QR. It includes a browser demo that runs entirely on the client. The same approach is used on the [QRIS checkout](https://www.jarvisdeveloper.web.id/bayar/?paket=compro-basic) above. The repository uses a fictional sample payload and does not include a live merchant QR or account data.
+
 ## Stack used across this work
 
 Cloudflare Workers and Pages, D1 / KV, React, FastAPI, MongoDB, QRIS payments.
